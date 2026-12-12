@@ -1,10 +1,10 @@
-package com.tropelcare.a_bancoproyecto;
+package com.miguelflores.paymentswitch;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class ABancoProyectoApplicationTests {
+class PaymentSwitchApplicationTests {
 
     @Test
     void contextLoads() {
